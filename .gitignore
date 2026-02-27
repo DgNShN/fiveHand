@@ -1,0 +1,33 @@
+# IDE
+.idea/
+.vs/
+*.suo
+*.user
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+Scripts/
+pyvenv.cfg
+
+# Build
+*.exe
+*.spec
+build/
+dist/
+
+# Screenshots
+fiveHand_screenshots/
+
+# OS
+.DS_Store
+Thumbs.db
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+__pycache__/
+*.pyc
